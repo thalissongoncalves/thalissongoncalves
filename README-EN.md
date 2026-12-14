@@ -49,8 +49,8 @@ Open to remote backend roles.
   
 ## 🚀 Featured Projects
 
-- 🛠️ [My Portfolio](https://thalisson-goncalves.vercel.app) — Experience, skills and projects.
-- 🗺️ [Treasure Hunt](https://github.com/thalissongoncalves/Treasure-Hunt-Plugin) — Multi-server treasure hunt for Paper/Spigot. Player progress lives in MySQL behind a HikariCP connection pool, so several servers share one state. Technologies used: Java 17 | MySQL | HikariCP | Paper API.
-- 🛡️ [Simple Admin Manager](https://github.com/thalissongoncalves/Plugin-Simple-Admin-Manager) — Moderation toolkit with granular permissions and timed bans and mutes, for Java/Paper 17 and 21. Technologies used: Java 21 | Paper API.
-- 📋 [Whitelist Pro](https://builtbybit.com/resources/advanced-whitelist-gui.104880/) — Whitelist with entries that expire on their own, an audit log and YAML or SQLite storage. Sold on BuiltByBit. Technologies used: Java 17 | SQLite | Paper API.
-- 🎯 [Void Guns](https://builtbybit.com/resources/void-guns.103060/) — Config-driven plugin with a trigger system and an auto-generated resource pack. Sold on BuiltByBit. Technologies used: Java 17 | Paper API.
+- 🛠️ [My Portfolio](https://thalisson-goncalves.vercel.app) - Experience, skills and projects.
+- 🗺️ [Treasure Hunt](https://github.com/thalissongoncalves/Treasure-Hunt-Plugin) - Multi-server treasure hunt for Paper/Spigot. Player progress lives in MySQL behind a HikariCP connection pool, so several servers share one state. Technologies used: Java 17 | MySQL | HikariCP | Paper API.
+- 🛡️ [Simple Admin Manager](https://github.com/thalissongoncalves/Plugin-Simple-Admin-Manager) - Moderation toolkit with granular permissions and timed bans and mutes, for Java/Paper 17 and 21. Technologies used: Java 21 | Paper API.
+- 📋 [Whitelist Pro](https://builtbybit.com/resources/advanced-whitelist-gui.104880/) - Whitelist with entries that expire on their own, an audit log and YAML or SQLite storage. Sold on BuiltByBit. Technologies used: Java 17 | SQLite | Paper API.
+- 🎯 [Void Guns](https://builtbybit.com/resources/void-guns.103060/) - Config-driven plugin with a trigger system and an auto-generated resource pack. Sold on BuiltByBit. Technologies used: Java 17 | Paper API.
