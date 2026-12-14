@@ -49,8 +49,8 @@ Aberto a vagas backend remotas.
   
 ## 🚀 Projetos em Destaque
 
-- 🛠️ [Meu portfólio](https://thalisson-goncalves.vercel.app) — Experiência, skills e projetos.
-- 🗺️ [Treasure Hunt](https://github.com/thalissongoncalves/Treasure-Hunt-Plugin) — Caça ao tesouro multi-servidor para Paper/Spigot. O progresso dos jogadores fica no MySQL, atrás de um pool de conexões HikariCP, e vários servidores compartilham o mesmo estado. Tecnologias utilizadas: Java 17 | MySQL | HikariCP | Paper API.
-- 🛡️ [Simple Admin Manager](https://github.com/thalissongoncalves/Plugin-Simple-Admin-Manager) — Kit de moderação com permissões granulares e ban e mute temporários, para Java/Paper 17 e 21. Tecnologias utilizadas: Java 21 | Paper API.
-- 📋 [Whitelist Pro](https://builtbybit.com/resources/advanced-whitelist-gui.104880/) — Whitelist com entradas que expiram sozinhas, log de auditoria e armazenamento em YAML ou SQLite. Vendido na BuiltByBit. Tecnologias utilizadas: Java 17 | SQLite | Paper API.
-- 🎯 [Void Guns](https://builtbybit.com/resources/void-guns.103060/) — Plugin guiado por configuração, com sistema de gatilhos e resource pack gerado automaticamente. Vendido na BuiltByBit. Tecnologias utilizadas: Java 17 | Paper API.
+- 🛠️ [Meu portfólio](https://thalisson-goncalves.vercel.app) - Experiência, skills e projetos.
+- 🗺️ [Treasure Hunt](https://github.com/thalissongoncalves/Treasure-Hunt-Plugin) - Caça ao tesouro multi-servidor para Paper/Spigot. O progresso dos jogadores fica no MySQL, atrás de um pool de conexões HikariCP, e vários servidores compartilham o mesmo estado. Tecnologias utilizadas: Java 17 | MySQL | HikariCP | Paper API.
+- 🛡️ [Simple Admin Manager](https://github.com/thalissongoncalves/Plugin-Simple-Admin-Manager) - Kit de moderação com permissões granulares e ban e mute temporários, para Java/Paper 17 e 21. Tecnologias utilizadas: Java 21 | Paper API.
+- 📋 [Whitelist Pro](https://builtbybit.com/resources/advanced-whitelist-gui.104880/) - Whitelist com entradas que expiram sozinhas, log de auditoria e armazenamento em YAML ou SQLite. Vendido na BuiltByBit. Tecnologias utilizadas: Java 17 | SQLite | Paper API.
+- 🎯 [Void Guns](https://builtbybit.com/resources/void-guns.103060/) - Plugin guiado por configuração, com sistema de gatilhos e resource pack gerado automaticamente. Vendido na BuiltByBit. Tecnologias utilizadas: Java 17 | Paper API.
