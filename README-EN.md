@@ -2,13 +2,13 @@
 
 <div align="center">
 
-  [![Portuguese](https://flagsapi.com/BR/flat/32.png)](README.md)
-  [![English](https://flagsapi.com/US/flat/32.png)](README-EN.md)
+  [![Portuguese](https://flagsapi.com/BR/flat/32.png)](README-PT.md)
+  [![English](https://flagsapi.com/US/flat/32.png)](README.md)
   
 </div>
 
 <p align="center">
-  I started my programming studies in July/2022 | thalissongdev@gmail.com | Software Developer
+  Backend Developer · Java | Brazil (UTC−3) | thalissongdev@gmail.com
 </p>
 
 <br/>
@@ -21,43 +21,36 @@
 <h2>🔎 About me</h2>
 
 <p>
-   I am a Full Stack Software Developer with a backend focus, specialized in building APIs and system integrations.
+I build server-side software in Java: APIs, data and integrations. I care about code that is tested and easy to change.
 
-I develop complete web applications using Node.js and Spring Boot on the backend and React on the frontend, creating structured, scalable and maintainable systems.
+Before Java, I spent almost two years as a full-stack developer at Grupo EROS, building system integrations, REST APIs and automation with Python and JavaScript.
 
-I have experience with API development, PostgreSQL and MongoDB data modeling, as well as automation and system integrations.
+Now I'm building backend services with Java 21 and Spring Boot, with PostgreSQL, tests and Docker.
 
-My work prioritizes clean architecture, well-structured code and real-world problem solving.
-
-Currently seeking opportunities as a Full Stack Software Developer, contributing to the development of robust and efficient systems.
+Open to remote backend roles.
 </p>
   
 <h2>🛠️ Skills</h2>
 
   <p>
-    Programming Languages: <br/>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,py,ts,java" /></a>
+    Focus: <br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=java,spring,postgresql,docker" /></a>
   </p>
 
   <p>
-    Front-end: <br/>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,tailwindcss" /></a>
-  </p>
-
-  <p>
-    Back-end: <br/>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,mysql,npm,nodejs,spring,mongodb,postgresql" /></a>
+    Also worked with: <br/>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,nodejs,py,mysql,mongodb,react,nextjs,angular,linux" /></a>
   </p>
 
   <p>
     Tools: <br/>
-      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=vite,git,github,githubactions,vscode,vercel" /></a>
+      <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=git,maven,github,githubactions,vscode,vercel" /></a>
   </p>
   
 ## 🚀 Featured Projects
 
-- 🛠️ [My Portfoly](https://thalisson-goncalves.vercel.app) — Personal projects and experiences.
-- 🧔 [Landing Page Pedro Acerbi | Freelance](https://pedro-acerbi-psychology.vercel.app/) — Technologies used: HTML | CSS | Bootstrap | JavaScript.
-- 🥗 [City Street Fair Guide](https://city-street-fair-guide.vercel.app/) - Technologies used: HTML | CSS | React | TypeScript | Vite.
-- 💸 [Mini Personal Financial Control](https://mini-personal-financial-control.vercel.app/) - Technologies used: HTML | CSS | React | TypeScript | Vite.
-- 🔗 [My favorite links](https://meus-links-favoritos-vite-react-ts.vercel.app/) - Technologies used: React | TypeScript | Vite | TailwindCSS.
+- 🛠️ [My Portfolio](https://thalisson-goncalves.vercel.app) — Experience, skills and projects.
+- 🗺️ [Treasure Hunt](https://github.com/thalissongoncalves/Treasure-Hunt-Plugin) — Multi-server treasure hunt for Paper/Spigot. Player progress lives in MySQL behind a HikariCP connection pool, so several servers share one state. Technologies used: Java 17 | MySQL | HikariCP | Paper API.
+- 🛡️ [Simple Admin Manager](https://github.com/thalissongoncalves/Plugin-Simple-Admin-Manager) — Moderation toolkit with granular permissions and timed bans and mutes, for Java/Paper 17 and 21. Technologies used: Java 21 | Paper API.
+- 📋 [Whitelist Pro](https://builtbybit.com/resources/advanced-whitelist-gui.104880/) — Whitelist with entries that expire on their own, an audit log and YAML or SQLite storage. Sold on BuiltByBit. Technologies used: Java 17 | SQLite | Paper API.
+- 🎯 [Void Guns](https://builtbybit.com/resources/void-guns.103060/) — Config-driven plugin with a trigger system and an auto-generated resource pack. Sold on BuiltByBit. Technologies used: Java 17 | Paper API.
